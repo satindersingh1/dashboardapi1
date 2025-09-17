@@ -1,0 +1,15 @@
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\bin\Debug\net8.0\DashBoardApi.Infrastructure.deps.json
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\bin\Debug\net8.0\DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\bin\Debug\net8.0\DashBoardApi.Infrastructure.pdb
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\bin\Debug\net8.0\DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\bin\Debug\net8.0\DashBoardApi.Domain.pdb
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.AssemblyInfo.cs
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\refint\DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoardApi.Infrastructure.pdb
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\ref\DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Infrastructure\obj\Debug\net8.0\DashBoar.DF19F671.Up2Date

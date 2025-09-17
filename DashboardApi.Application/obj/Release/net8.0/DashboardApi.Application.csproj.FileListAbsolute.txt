@@ -1,0 +1,17 @@
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashboardApi.Application.deps.json
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashboardApi.Application.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashBoardApi.Domain.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\DashBoardApi.Infrastructure.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.csproj.AssemblyReference.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.AssemblyInfoInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.AssemblyInfo.cs
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.csproj.CopyComplete
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\refint\DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\DashboardApi.Application.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\ref\DashboardApi.Application.dll

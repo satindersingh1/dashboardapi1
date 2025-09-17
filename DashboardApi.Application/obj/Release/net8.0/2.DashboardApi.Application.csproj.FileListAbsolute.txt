@@ -1,0 +1,17 @@
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\2.DashboardApi.Application.deps.json
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\2.DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\2.DashboardApi.Application.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\1.DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\3.DashBoardApi.Infrastructure.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\1.DashBoardApi.Domain.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\bin\Release\net8.0\3.DashBoardApi.Infrastructure.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.csproj.AssemblyReference.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.AssemblyInfoInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.AssemblyInfo.cs
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.csproj.CopyComplete
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\refint\2.DashboardApi.Application.dll
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\2.DashboardApi.Application.pdb
+C:\Users\Satinder Singh\source\core\repos\DashboardApi.Application\obj\Release\net8.0\ref\2.DashboardApi.Application.dll

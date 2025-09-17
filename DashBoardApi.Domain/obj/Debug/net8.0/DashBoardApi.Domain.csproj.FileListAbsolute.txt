@@ -1,0 +1,11 @@
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\bin\Debug\net8.0\DashBoardApi.Domain.deps.json
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\bin\Debug\net8.0\DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\bin\Debug\net8.0\DashBoardApi.Domain.pdb
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.AssemblyInfo.cs
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\refint\DashBoardApi.Domain.dll
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\DashBoardApi.Domain.pdb
+C:\Users\Satinder Singh\source\core\repos\DashBoardApi.Domain\obj\Debug\net8.0\ref\DashBoardApi.Domain.dll
