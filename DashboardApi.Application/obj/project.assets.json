@@ -622,11 +622,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashboardApi.Application\\DashboardApi.Application.csproj",
+      "projectUniqueName": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashboardApi.Application\\DashboardApi.Application.csproj",
       "projectName": "DashboardApi.Application",
-      "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashboardApi.Application\\DashboardApi.Application.csproj",
+      "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashboardApi.Application\\DashboardApi.Application.csproj",
       "packagesPath": "C:\\Users\\Satinder Singh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashboardApi.Application\\obj\\",
+      "outputPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashboardApi.Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Satinder Singh\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -643,11 +643,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
-              "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj"
+            "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
+              "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj"
             },
-            "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj"
+            "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj"
             }
           }
         }

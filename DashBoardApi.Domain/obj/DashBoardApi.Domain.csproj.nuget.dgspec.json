@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {}
+    "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
+    "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
         "projectName": "DashBoardApi.Domain",
-        "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
+        "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
         "packagesPath": "C:\\Users\\Satinder Singh\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Satinder Singh\\AppData\\Roaming\\NuGet\\NuGet.Config",

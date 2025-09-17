@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/tkIeAQwHjXwWXZBi6HKTiIjt5OhgLwUvTxKALkRsnt0xxVBE3QayGEzpkJBxAsHYCYSEeDxxSldWc55BbWAqA==",
+  "dgSpecHash": "YbwLSnlXKDf5ce3ngS4YjJU8aH0KkiB4W0o+YY1bnx89aYcAjvY0xbvXO93kbY6Hr3OPfcnCfrOXHGJOGVUwzQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
+  "projectFilePath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

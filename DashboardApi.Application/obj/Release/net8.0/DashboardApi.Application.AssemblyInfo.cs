@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DashboardApi.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b51ea7c8ad5b2e244e63cb5e0c316405438f6ee9")]
 [assembly: System.Reflection.AssemblyProductAttribute("DashboardApi.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DashboardApi.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

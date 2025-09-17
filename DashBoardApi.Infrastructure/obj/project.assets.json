@@ -603,11 +603,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj",
       "projectName": "DashBoardApi.Infrastructure",
-      "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Infrastructure\\DashBoardApi.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\Satinder Singh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Satinder Singh\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -624,8 +624,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
-              "projectPath": "C:\\Users\\Satinder Singh\\source\\core\\repos\\DashBoard\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj"
+            "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj": {
+              "projectPath": "C:\\Users\\Satinder Singh\\Source\\Repos\\dashboardapi1\\DashBoardApi.Domain\\DashBoardApi.Domain.csproj"
             }
           }
         }
